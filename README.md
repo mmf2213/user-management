@@ -97,19 +97,19 @@ Open your browser and navigate to http://localhost:8501.
 1. User Registration (Signup)
 Form validating password rules and unique username.
 
-![Signup Page](screenshots/signup.png)
+![Signup Page](signup.png.png)
 
 2. User Login
 Secure login interface with error handling for invalid credentials.
 
-![Login Page](screenshots/login.png)
+![Login Page](login.png.png)
 
 3. Welcome Page & Dashboard
 Personalized dashboard upon successful authentication.
 
-![Welcome Page](screenshots/welcome.png)
+![Welcome Page](welcome.png.png)
 
 4. Update Account & Delete Account Options
 Tabbed menu allowing live profile edits and account deletion confirmation.
 
-![Update and Delete Account](screenshots/update_delete.png)
+![Update and Delete Account](update_delete.png.png)
